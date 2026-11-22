@@ -1,0 +1,57 @@
+<html>
+<head>
+<style>
+.pimg1, .pimg2, .pimg3 {
+position: relative;
+opacity: 0,70;
+background-position: center;
+background-size: cover;
+background-repeat: no repeat;
+background-attachment: fixed;
+.pimg1 {
+background-image: url('image1.jpg');
+min-height: 100%;
+}
+.pimg2 {
+background-image: url('image2.jpg');
+min-height: 400px;
+}
+.pimg3 {
+background-image: url('image3.jpg');
+min-height: 400px;
+}
+.section {
+text-align: center;
+padding: 50px 80px;
+}
+.section-light {
+background-color: whitesmoke;
+color: bisque;
+}
+.section-dark {
+background-color: black;
+color: chocolate;
+}
+.ptext {
+position: absolute;
+top: 50%;
+width: 100%;
+text-align: center;
+color: lawngreen;
+font-size: 27px;
+letter-spacing: 8px;
+text-transform: uppercase;
+}
+.ptext .border {
+background-color: red;
+color: blue;
+padding: 20px;
+}
+.ptext .border.trans {
+background-color: transparent;
+}
+@media(max-weight:568px){
+.pimg1, .pimg2, .pimg3 {
+background-attachment: scroll;
+}
+}
