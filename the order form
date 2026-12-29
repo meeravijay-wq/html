@@ -37,3 +37,15 @@ const hour = new Date().getHours();
 let greeting = 'Good evening';
 if (hour < 12) greeting='Good morning' ; else if (hour < 18) greeting='Good afternoon' ;
     document.getElementById('greeting').textContent=greeting + ', welcome to Little Bean Cafe' ;
+    <meta name="description" content="Little Bean Cafe is a pretend coffee shop website made by a student with HTML, CSS, Bootstrap and JavaScript.">
+<title>Little Bean Cafe</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+const SHOP_EMAIL = 'your.email@example.com'; // change this to an address an adult agrees to show
+git init
+git add .
+git commit -m "My cafe website"
+git branch -M main
+git remote add origin https://github.com/USERNAME/coffee-site.git
+git push -u origin main
+https://USERNAME.github.io/coffee-site/
